@@ -3,8 +3,8 @@
   "WorkspaceRootPath": "C:\\TP KPL\\Modul4_103022400121\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{556E488E-521F-4D84-8B5D-D922CE79A367}|Modul4_103022400121\\Modul4_103022400121.csproj|c:\\tp kpl\\modul4_103022400121\\modul4_103022400121\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{556E488E-521F-4D84-8B5D-D922CE79A367}|Modul4_103022400121\\Modul4_103022400121.csproj|solutionrelative:modul4_103022400121\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{68AD0732-DC7F-7142-167E-ECDB67541E4A}|Modul4_103022400121\\Modul4_103022400121.csproj|c:\\tp kpl\\modul4_103022400121\\modul4_103022400121\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{68AD0732-DC7F-7142-167E-ECDB67541E4A}|Modul4_103022400121\\Modul4_103022400121.csproj|solutionrelative:modul4_103022400121\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     }
   ],
   "DocumentGroupContainers": [
@@ -38,9 +38,9 @@
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\TP KPL\\Modul4_103022400121\\Modul4_103022400121\\Program.cs",
               "RelativeDocumentMoniker": "Modul4_103022400121\\Program.cs",
-              "ToolTip": "C:\\TP KPL\\Modul4_103022400121\\Modul4_103022400121\\Program.cs",
-              "RelativeToolTip": "Modul4_103022400121\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "ToolTip": "C:\\TP KPL\\Modul4_103022400121\\Modul4_103022400121\\Program.cs*",
+              "RelativeToolTip": "Modul4_103022400121\\Program.cs*",
+              "ViewState": "AgIAABgAAAAAAAAAAAAYwCgAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
               "WhenOpened": "2026-03-28T06:38:25.987Z",
               "EditorCaption": ""
